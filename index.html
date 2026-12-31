@@ -45,25 +45,28 @@
 
     .kitty-item {
       position: absolute;
-      width: 64px;
-      height: 64px;
+      width: 62px;
+      height: 62px;
       image-rendering: pixelated;
       filter: drop-shadow(0 6px 12px rgba(217, 107, 150, 0.22));
       animation: floatKitty 4.2s ease-in-out infinite;
     }
 
-    .k1 { top: 5%; left: 4%; animation-delay: 0s; }
-    .k2 { top: 12%; right: 5%; animation-delay: -1.1s; }
-    .k3 { top: 48%; left: 2.5%; animation-delay: -2.2s; }
-    .k4 { top: 62%; right: 3%; animation-delay: -0.7s; }
-    .k5 { bottom: 14%; left: 6%; animation-delay: -1.8s; }
+    .k1 { top: 4%; left: 3.5%; animation-delay: 0s; }
+    .k2 { top: 10%; right: 4.5%; animation-delay: -1.1s; }
+    .k3 { top: 34%; left: 2%; animation-delay: -2.2s; }
+    .k4 { top: 42%; right: 2.5%; animation-delay: -0.7s; }
+    .k5 { bottom: 16%; left: 4.5%; animation-delay: -1.8s; }
+    .k6 { top: 68%; left: 3%; animation-delay: -2.8s; }
+    .k7 { bottom: 20%; right: 4%; animation-delay: -1.4s; }
+    .k8 { top: 23%; left: 16%; width: 46px; height: 46px; opacity: 0.85; animation-delay: -0.4s; }
 
     @keyframes floatKitty {
       0%, 100% { transform: translateY(0px) rotate(-3deg); }
       50% { transform: translateY(-9px) rotate(3deg); }
     }
 
-    /* Frame ren coquette bao quanh */
+    /* Frame ren bao quanh */
     .coquette-frame {
       position: relative;
       z-index: 2;
@@ -290,12 +293,13 @@
 
     @media (max-width: 540px) {
       .coquette-frame { margin: 16px 10px 104px; padding: 20px 12px 24px; }
-      .kitty-item { width: 48px; height: 48px; }
+      .kitty-item { width: 46px; height: 46px; }
+      .k8 { width: 36px; height: 36px; left: 10%; }
     }
   </style>
 </head>
 <body>
-  <!-- Hello Kitty pixel 5 biểu cảm khác nhau -->
+  <!-- Hello Kitty pixel 8 biểu cảm khác nhau -->
   <div class="kitty-field" aria-hidden="true">
     <!-- 1. Vui vẻ -->
     <svg class="kitty-item k1" viewBox="0 0 16 16">
@@ -364,6 +368,45 @@
       <rect x="13" y="1" width="2" height="1" fill="#d96b96"/>
       <rect x="14" y="2" width="2" height="1" fill="#d96b96"/>
     </svg>
+
+    <!-- 6. Nháy mắt -->
+    <svg class="kitty-item k6" viewBox="0 0 16 16">
+      <rect x="2" y="2" width="3" height="3" fill="#fff"/>
+      <rect x="11" y="2" width="3" height="3" fill="#fff"/>
+      <rect x="2" y="5" width="12" height="8" fill="#fff"/>
+      <rect x="1" y="6" width="14" height="6" fill="#fff"/>
+      <rect x="11" y="1" width="3" height="2" fill="#ff6aa6"/>
+      <rect x="4" y="8" width="2" height="2" fill="#4a2b38"/>
+      <rect x="10" y="9" width="2" height="1" fill="#4a2b38"/>
+      <rect x="7" y="10" width="2" height="1" fill="#f2b705"/>
+    </svg>
+
+    <!-- 7. Xì tin / thè lưỡi -->
+    <svg class="kitty-item k7" viewBox="0 0 16 16">
+      <rect x="2" y="2" width="3" height="3" fill="#fff"/>
+      <rect x="11" y="2" width="3" height="3" fill="#fff"/>
+      <rect x="2" y="5" width="12" height="8" fill="#fff"/>
+      <rect x="1" y="6" width="14" height="6" fill="#fff"/>
+      <rect x="2" y="1" width="3" height="2" fill="#ff85b5"/>
+      <rect x="4" y="8" width="2" height="2" fill="#4a2b38"/>
+      <rect x="10" y="8" width="2" height="2" fill="#4a2b38"/>
+      <rect x="7" y="10" width="2" height="1" fill="#f2b705"/>
+      <rect x="8" y="11" width="2" height="2" fill="#ff6b9d"/>
+    </svg>
+
+    <!-- 8. Má trái tim -->
+    <svg class="kitty-item k8" viewBox="0 0 16 16">
+      <rect x="2" y="2" width="3" height="3" fill="#fff"/>
+      <rect x="11" y="2" width="3" height="3" fill="#fff"/>
+      <rect x="2" y="5" width="12" height="8" fill="#fff"/>
+      <rect x="1" y="6" width="14" height="6" fill="#fff"/>
+      <rect x="12" y="2" width="2" height="2" fill="#ff4d94"/>
+      <rect x="4" y="8" width="2" height="2" fill="#4a2b38"/>
+      <rect x="10" y="8" width="2" height="2" fill="#4a2b38"/>
+      <rect x="2" y="10" width="2" height="2" fill="#ff4d94"/>
+      <rect x="12" y="10" width="2" height="2" fill="#ff4d94"/>
+      <rect x="7" y="10" width="2" height="1" fill="#ff5c9d"/>
+    </svg>
   </div>
 
   <main class="coquette-frame">
@@ -376,7 +419,7 @@
     </div>
 
     <section class="card" id="quizSection">
-      <div class="eyebrow">Coquette 2027 · Dành cho Bông</div>
+      <div class="eyebrow">2027 · Dành cho Bông</div>
       <h1 class="quiz-title">Idol của Bông và Ve là...</h1>
       <div class="options">
         <button class="opt-btn" type="button" onclick="checkAnswer('wrong')">Huấn Rose, Xiang</button>
